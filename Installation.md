@@ -31,7 +31,11 @@ rails db:migrate
 rails ingest_all:geojsons_task
 ```
 
-The above command should setup the database with all required data seeded for the application to run.
+The above command should setup the database with all required data seeded for the application to run. If any additional geojson data to be added, First place the geojson file into S3 then run the following
+
+```
+rake import_geojsons:ingest_service_assets["Hyderabad_bus_stops.geojson","basic_service","public_transport","bus_stop","bus_stop_location"]
+```
 
 ### Admin
 
