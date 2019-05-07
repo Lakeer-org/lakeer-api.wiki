@@ -12,7 +12,7 @@ AWS S3 for storing geojson files
 
 * The API is based on REST Architecture
 * The GRAPE Framework is used to build the API
-* Documentation is managed via swagger - https://gis-api.aiesec.org/swagger
+* Documentation is managed via swagger - http://jaguar.lakeer-production.c66.me/swagger
 
 
 ### Gem dependencies / System dependencies
