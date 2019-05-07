@@ -19,13 +19,17 @@ AWS S3 for storing geojson files
 
 You will have to install first and then the gem needs to be installed
 
+```
 sudo apt-get install libgeos-dev
-sudo apt-get install libproj-dev Getting Started'
+sudo apt-get install libproj-dev
+```
 
 ### Database creation and seeding data
 
+```
 rails db:migrate
 rails ingest_all:geojsons_task
+```
 
 The above command should setup the database with all required data seeded for the application to run.
 
